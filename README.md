@@ -90,7 +90,7 @@ The analysis covers **data cleaning, exploratory data analysis (EDA), and insigh
 Here are some key visualizations from the analysis:
 
 * **Growth of Airbnb Listings in Paris**
-  ![Listings Growth](build/listings_growth.png)
+  ![Listings Growth](listings_growth.png)
 
 * **Average Price by Locality**
   ![Price by Locality](build/price_locality.png)
