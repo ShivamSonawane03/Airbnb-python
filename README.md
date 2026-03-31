@@ -93,20 +93,10 @@ Here are some key visualizations from the analysis:
   ![Listings Growth](listings_growth.png)
 
 * **Average Price by Locality**
-  ![Price by Locality](build/price_locality.png)
+  ![Price by Locality](price_locality.png)
 
 * **Impact of 2017 Regulation on Host Entries**
-  ![Regulation Impact](build/regulation_impact.png)
-
----
-CODE : 
-code of project on kaggle :
-
-
-link :Check out my project on Kaggle: [Click here to Open Project](https://www.kaggle.com/code/vaibhavjitendrapatil/airbnb-jason)
-
-
----
+  ![Regulation Impact](regulation_impact.png)
 
 ## 🙌 Acknowledgments
 
